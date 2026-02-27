@@ -1,4 +1,3 @@
-from numpy.lib.function_base import delete
 from models.textcnn import *
 from models.textrnn import *
 from models.textBert import *
@@ -263,7 +262,7 @@ def runModel(C, supervise_ratio, pretrain, use_dataset_percent):
 
 if __name__ == "__main__":
     BATCH_SIZE = 1024
-    EPOCH = 100
+    EPOCH = 10
     LR = 1e-3
     WEIGHT_DECAY = 10e-5
     train_and_test_epoch = EPOCH-1  # test epoch

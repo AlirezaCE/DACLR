@@ -113,7 +113,7 @@ def get_mean_and_std(filename):
 def gen_vocab_dicts(files, output_pickle_path, huge_word2vec):
 
     vocab = set()
-    text_embeddings = open(huge_word2vec, 'r').readlines()
+    text_embeddings = open(huge_word2vec, 'r', encoding='utf-8').readlines()
     word2vec = {}
 
 

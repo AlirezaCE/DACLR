@@ -45,4 +45,4 @@ if __name__ == "__main__":
 		writer.write(line + '\n')
 	writer.close()
 
-	gen_vocab_dicts(['../data/subj/train_orig.txt', '../data/subj/test.txt'], '../data/subj/train_subj_word2vec.pkl', '../../../dataset/word2vec/glove.840B.300d.txt')
+	gen_vocab_dicts(['../data/subj/train_orig.txt', '../data/subj/test.txt'], '../data/subj/train_subj_word2vec.pkl', '../glove.840B.300d.txt')
